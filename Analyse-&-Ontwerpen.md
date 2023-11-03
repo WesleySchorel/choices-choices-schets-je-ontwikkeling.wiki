@@ -8,6 +8,11 @@ Je ziet mij werken in (mijn) een kantoor bezig met opdrachten van klanten.
 
 ![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/a6b86115-3fdb-44b5-8a8c-0415c42103cd)
 
+Ik heb na het schetsen op papier ook een digitale versie gemaakt.
+
+![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/65d239cf-4c25-4ffe-8117-32fae29dd2d7)
+
+
 ## Tijdlijn
 Ik heb een tijdlijn gemaakt en nagedacht over wanneer ik welke doelen voor mijzelf heb. Ik noem mijn tijdlijn: My Journey
 
