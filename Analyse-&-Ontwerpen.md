@@ -4,7 +4,7 @@ In deze deeltaak heb ik een Spinnenwebdiagram getekend. Hier heb ik aan de hand 
 ![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/40737683-1b0b-4174-af58-06c71a33f305)
 
 ## Mijzelf in de toekomst.
-
+Je ziet mij werken in (mijn) een kantoor bezig met opdrachten van klanten.
 ![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/a6b86115-3fdb-44b5-8a8c-0415c42103cd)
 
 ## Metafoor
