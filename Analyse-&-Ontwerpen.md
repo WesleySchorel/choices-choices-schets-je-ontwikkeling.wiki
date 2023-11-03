@@ -5,7 +5,14 @@ In deze deeltaak heb ik een Spinnenwebdiagram getekend. Hier heb ik aan de hand 
 
 ## Mijzelf in de toekomst.
 Je ziet mij werken in (mijn) een kantoor bezig met opdrachten van klanten.
+
 ![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/a6b86115-3fdb-44b5-8a8c-0415c42103cd)
+
+## Tijdlijn
+Ik heb een tijdlijn gemaakt en nagedacht over wanneer ik welke doelen voor mijzelf heb.
+
+![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/d3cd3b67-2875-4f2c-a8e5-2204af0c4e21)
+
 
 ## Metafoor
 Ik heb een metafoor getekend met de titel “Een race naar de toekomst” (een MarioKart metafoor) Het metafoor staat voor dat je zo snel mogelijk bij de finish wilt zijn, maar je komt allemaal obstakels tegen, schilden banaantjes, de schilden zijn dan de frameworks en tooling die je kan kiezen, je moet besluiten wanneer je het schild inzet om te winnen, je kiest welke tech stack gepast is voor een project om een mooi product neer te zetten..
