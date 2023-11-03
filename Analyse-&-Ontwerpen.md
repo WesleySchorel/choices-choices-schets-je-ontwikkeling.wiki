@@ -11,7 +11,7 @@ Je ziet mij werken in (mijn) een kantoor bezig met opdrachten van klanten.
 ## Tijdlijn
 Ik heb een tijdlijn gemaakt en nagedacht over wanneer ik welke doelen voor mijzelf heb. Ik noem mijn tijdlijn: My Journey
 
-![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/d3cd3b67-2875-4f2c-a8e5-2204af0c4e21)
+![image](https://github.com/WesleySchorel/choices-choices-schets-je-ontwikkeling/assets/112857487/bfe0350b-f821-4192-bd5b-f0963f494da1)
 
 
 ## Metafoor
